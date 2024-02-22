@@ -20,6 +20,10 @@ Country : Ghana
 
 Alma matter : Camisco, Chemu shs
 
+Father's name : Ibrahim Salisu Yaro
+
+Mother's name : Ayisha Mahmud 
+
 ***
 
 ***
