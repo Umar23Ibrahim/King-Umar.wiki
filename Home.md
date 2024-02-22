@@ -7,9 +7,17 @@ I hope you gonna enjoy my page. !
 
 
 Name : Umar Ibrahim
+
+
 Age : 24
+
+
 DOB : 23-03-2000
+
+
 Country : Ghana
+
+
 Alma matter : Camisco, Chemu shs
 
 ***
